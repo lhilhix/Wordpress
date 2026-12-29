@@ -1,0 +1,967 @@
+### Plásticos Bueso — Complete redesign strategy
+
+Strategic design, UX, catalogue, conversion, SEO and technical roadmap · December 2026
+
+The redesign should preserve the company's industrial identity and history, but give it the visual quality and commercial functionality of a modern European manufacturing brand.
+
+I've now examined the homepage and the individual injection, galvanoplasty, vacuum metallization and product catalogue pages.
+
+[Open current website](https://bueso.pt/?utm_source=chatgpt.com)
+
+### 1\. The new strategic positioning
+
+I recommend positioning Plásticos Bueso around one central idea:
+
+### PLÁSTICOS BUESO
+
+### From concept to component. From component to perfection.
+
+Integrated plastic manufacturing and premium surface finishing. Made in Braga, Portugal, since 1964.
+
+### 1964
+
+Industrial heritage
+
+### 3
+
+Core technologies
+
+INJECTION · GALVANOPLASTY · VACUUM METALLIZATION
+
+The company should have three distinct commercial pillars:
+
+![Injection Molding Manufacturer & Supplier in China - Shenzhen Perfect Precision Products Co., Ltd.](https://images.openai.com/static-rsc-4/eelJGygv67cQAHQxWOnKTksqnmFUaUawJyxoS4hZpKDSrHjSZiOFzZPvnrwMVaYOOkdz7MZU3A_nhvdQiZlJr0_wAVaknIbZvow02iCLldEixbAXISLseMAwcNW-tghDj-AyBku3v-3wzkQflnIgmrxObCVeYblvNV6CXO7swiUJ_6Q2JnJsYwDEJiOhbwxe?purpose=fullsize)
+
+Industrial services
+
+Manufacturing and finishing
+
+![Sofa Corner Leg Metal Feet For Furniture Modern Metal Chrome Furniture Leg For Sofa | Bestsuppliers.com](https://images.openai.com/static-rsc-4/ym3M8700bNpzI81iz2agE3BpESMMZwo_zXPidniKwKgZeE91iOHIYzXzyuG865KiRKRKAakQvyqGI0Q6yp4I8adgWcjqhOnIgGY2vo8b7O9a1WpGxxGUVIhdtPBDitVeglDrvw_6sI0A68YogiiMmul2ssIyZvA_oCBXM9QESJ8imWHNS-4x6eSlHz6dMBzp?purpose=fullsize)
+
+Furniture products
+
+Sofa feet and accessories
+
+![Reflector Main Light Left | 200 Mercedes-Benz w123 | Niemöller](https://images.openai.com/static-rsc-4/CJ084CddhLvOqd3px4tltnA7z-PKNEGhMh0PPwHb6aYgQXUJ4jV7bkm3AvMsJMJU7IEKKaz44n_Or38WaOE4dHz_-Fo0OHJGhIRxfq5r2hliGxOvhBKsRd47Ddg_Uhz_oxKku3GpqBnoGjk5dtffNK9Y4pT4WPBv-U6x1eo19aOaTe5TjxfupZJBchYaajhs?purpose=fullsize)
+
+Specialist restoration
+
+Classic vehicle optics
+
+An additional opportunity is to create a dedicated sanitary products section, since the company also develops products for that sector.
+
+### 2\. New website architecture
+
+I would reorganise the website into the following structure.
+
+| Main navigation      | Pages                                   |
+| -------------------- | --------------------------------------- |
+| Home                 | Main commercial landing page            |
+| Industrial solutions | Injection, galvanoplasty, metallization |
+| Products             | Furniture, sanitary, product catalogue  |
+| Projects             | Applications, case studies, finishes    |
+| Restoration          | Classic automotive components           |
+| Company              | History, factory, technology            |
+| Contact              | Quotations, enquiries, location         |
+
+The key change is that the Products section becomes a genuine product-discovery experience, while Industrial Solutions becomes a dedicated route for companies seeking manufacturing partners.
+
+### Recommended sitemap
+
+```text
+
+BUESO.PT
+│
+├── Home
+│
+├── Industrial Solutions
+│   ├── Plastic Injection
+│   ├── Plastic Chrome Plating
+│   ├── Vacuum Metallization
+│   └── Custom Manufacturing
+│
+├── Products
+│   ├── Furniture Components
+│   │   ├── Sofa Feet
+│   │   ├── Furniture Bars
+│   │   └── Accessories
+│   ├── Sanitary Products
+│   ├── Product Catalogue
+│   └── Product Details
+│
+├── Projects
+│   ├── Furniture
+│   ├── Sanitary
+│   ├── Industrial
+│   └── Automotive
+│
+├── Restoration
+│
+├── About Us
+│   ├── Our History
+│   ├── Our Factory
+│   └── Technology
+│
+└── Contact
+    ├── Industrial Enquiry
+    ├── Product Enquiry
+    └── Restoration Enquiry
+```
+
+### 3\. New visual identity
+
+I would avoid a generic technology-company aesthetic. Plásticos Bueso should feel like an established, sophisticated industrial manufacturer.
+
+The direction should combine:
+
+* European industrial design.
+
+* Premium furniture product photography.
+
+* Precision engineering.
+
+* Minimalist editorial layouts.
+
+* Cinematic factory photography.
+
+* Strong technical typography.
+
+### Proposed colour system
+
+Deep industrial charcoal
+
+#17252C · Main brand background
+
+Graphite
+
+#303E45 · Secondary surfaces
+
+Warm ivory
+
+#F3F2EE · Main light background
+
+Industrial silver
+
+#B9C1C3 · Metallic details
+
+Champagne bronze
+
+#B88A52 · Premium accents
+
+These are proposed colours, not measured colours from the existing logo.
+
+### Typography
+
+| Use                      | Proposed typeface |
+| ------------------------ | ----------------- |
+| Main headings            | Manrope           |
+| Body text                | Inter             |
+| Technical specifications | IBM Plex Mono     |
+| Product references       | IBM Plex Mono     |
+
+The existing logo should be retained unless a separate branding project is approved.
+
+### 4\. Homepage redesign — proposed experience
+
+The homepage should become the most important sales page.
+
+Here is the proposed structure, from top to bottom.
+
+### BUESO
+
+EN
+
+ENGINEERING · MANUFACTURING · FINISHING
+
+### Precision in every component. Excellence in every finish.
+
+Integrated industrial manufacturing in Portugal since 1964.
+
+Discover our capabilitiesExplore products
+
+![Why Electric Injection Molding Machines Are Revolutionizing Manufacturing Efficiency](https://images.openai.com/static-rsc-4/1Pht3gmUz1zdsbYzPDX0J1kgIHEXmW_4oKrr03kJv1yO_gTqb-FrObd1bJSDww0ft8MX6GGing5FtcYOYDr-Q6BV8rmSpEK1vRpUAQc0v_2-xRMuMvHKGkNxHWwTL7py1imchpJgAmuuwj5Xc8Uh6WGYyaTLP_KaS83on4HtdAbuS3w4OW770pWlgdxc3OHj?purpose=fullsize)
+
+Proposed hero photography direction
+
+01 / WHAT WE DO
+
+### Three technologies. One manufacturing partner.
+
+![Small Part Injection Molding - PSI Molded Plastics](https://images.openai.com/static-rsc-4/yYOSJG1b-0mIz2qWh1vW_MSbiJ0miCg1BVtML7CyKX0GjjKryo-20DFIHPv5WzHxPIWErVycHdKHwXYcYGlwQhEHxa7ijHNp82dccR0m3WK2qamiesegQvurlfq71pG2_0FuHBpwsjh6pSgQjVi4Ky4GgOp3BgaP0w8i5oqL_aQ4cAjH02VpPK1yATEkqem8?purpose=fullsize)
+
+Plastic injection
+
+Precision manufacturing.
+
+![Silver Chrome Plating Service for ABS plastic injection part, especially for home appliance, 48 or 72hrs salt testing approval. | Plastic chrome plating |](https://images.openai.com/static-rsc-4/KOCTd1hnU8YiRsRYGUBvEbHDPs2GgilAtgBii7XQdqZFU8Doe6l3lbX5tXDXT_dZksppXjWwIWIfRfrWgPC3l8ewVPECOZEtGCfyfkbnIsFsZkN2dBIoQ-q8QtEoUaw6kpzcHuilyq1u_y2tGtbzqlU-ZpQ-ICuZmCUYAu7n6CXkX4fvgNs9w18avyzbWVia?purpose=fullsize)
+
+Galvanoplasty
+
+Premium metallic finishes.
+
+![Metallizzazione](https://images.openai.com/static-rsc-4/4sA6U4CU8rOvxOJL4ss998I9oyzh4pvKhD1SRJkDx7SsdtnIuMn4MQJfLPYftcumEW-NoCW3hZAuyErLe0UbLoa0X3MSOw00DxlCtqA6vHQ617Osw0_4Hg7KCBN6NE0KsBwPtJdjy8OCkNiuf_bbFkBdHPF-ymBbQrvEvni6zUnf33BpWMQLiFUo6pqKEnQu?purpose=fullsize)
+
+Vacuum metallization
+
+Reflective and decorative finishes.
+
+02 / OUR PRODUCTS
+
+### Components designed to complete your furniture.
+
+![4pcs Metal Furniture Leg, 6.7 inch Sofa Couch Leg, Chrome Gold Furniture Feet | eBay](https://images.openai.com/static-rsc-4/W6nkBAHiUTcYSkWN0SRcNximPnmJq96wLq8rV60VrQl1mEDe4NzVeY971U5vQiuLVjj7Hnbgbea9YtSbhhT1FbTH92x8Ed0pCrHK5BJdwczBvbs2Ozz0kijyEvMN4yLsQN4qIvBlUxD5bEHn5-VTf5dnonBCleOqEYKLaEC8U3bpje0_ATZy57uCLo65YVNX?purpose=fullsize)
+
+### Furniture components
+
+Explore shapes, dimensions, references and metallic finishes.
+
+Explore product catalogue
+
+03 / OUR EXPERIENCE
+
+### Over six decades of industrial evolution.
+
+![SVAROX | Plastic Injection Molding Serbia - Precision Parts for Europe](https://images.openai.com/static-rsc-4/aC0ugHhjxcx19am9zAYGT-R8iyqDIl7oc7tu6VhDcE0QDOiom4iymX8tMduvFhB5UiI67CsjXRMBVz5BAs1L6k851eyXP_GTWLeMCPb7Awxm1DcnEnPMJ4AXnBJpdj9hhDJooSmZ6LOBUVKoohNvgT-ECjqG8W7ZNXiYDThUWw2pz94wGKij-lpIcYuCugCC?purpose=fullsize)
+
+### 1964
+
+Founded
+
+### 3
+
+Generations
+
+### PT
+
+Made in Portugal
+
+04 / LET'S WORK TOGETHER
+
+### Have a component to manufacture?
+
+Tell us about your project. Our team can evaluate the application, materials and manufacturing requirements.
+
+### Request an industrial quotation
+
+Send your specifications and drawings.
+
+This is a conceptual homepage layout, not a screenshot of the current website. The photography is illustrative.
+
+Important design decision: use actual photographs of the Bueso factory, equipment and products wherever possible. Authentic production imagery will be more persuasive than generic stock photographs.
+
+### 5\. The product catalogue — the biggest development opportunity
+
+I would treat the product catalogue as a separate mini-platform within the website.
+
+The current catalogue already has a useful foundation: product search, filters, sorting, box quantities and a multi-reference quotation list. Plásticos Bueso
+
+Rather than replacing this functionality, I would expand it.
+
+### A. New catalogue interface
+
+### Furniture components
+
+Catalogue concept
+
+Discover our collection of furniture feet, bars and accessories.
+
+Product category
+
+AllSofa feetFurniture bars
+
+Finish
+
+AllChromeGoldBlack
+
+![6" Chrome Furniture Leg, Sofa Leg, Italian Style Square Metal Leg Foot, for Sofa 801-6.6 | Alpha Furnishings
+ – alphafurnishings.com](https://images.openai.com/static-rsc-4/Hee431jYMUV3vjTrtnIAw9xtQ7UPuocBahYe9Z_nwFcxjKXrvy34DCTCRoT8sbl6B3sR9Ok19Onlzplwbsg-1melWthxuhhLWZSmPlQfNmqClSA78e18ge77ht2TQryN8m5rtWlrKkem3qMUxr9LkYoWL44fq5Ts_J15pr-AoDIBojemyXFVW8H0-aHso_Bp?purpose=fullsize)
+
+Delta
+
+DELTA · Chrome
+
+Modern geometric design
+
+View product concept
+
+![Dekor 17 cm Gold Altın Metal Mobilya Ayağı Dayanıklı Ayak Modern Tasarım Koltuk Sehpa TV Ünitesi](https://images.openai.com/static-rsc-4/YLuzCqQ45gnmS3pM7zJVEX3gRs49c8Uz1WSjEnw7iIpMYf3UrJCuGleEjNW-4q8mc4jXkGXT_Ca2opnJjHCHJzmuatLQUAdLhQAuWPDkH0RN3XUs79KIZEDn_EUJ2cGMsYQpi9P9T8O1M66yPlkJs6G7EI0gOQuf1APulZ0ygfJRqpfhJT-aUveQ_zYFcCZd?purpose=fullsize)
+
+Classic
+
+CLASSIC · Gold
+
+Elegant metallic finish
+
+View product concept
+
+![PATA METÁLICO PENNY H100-H120](https://images.openai.com/static-rsc-4/rCIuuYHxtpFyEdg1W74GU87GLyX4_YwfvgjmlrBZ2p-v_p2-f1a1wPg-y_xK_8_ZQfCi2vFMf5tVn2LVw15vl5GAuXtbIM26Dq0T6PTEQ_6iUVoy7b5k3j2RKOZmBlgm4tGwPnCjjDGG_gcQBuLNaK_7BNoLqCZAgLA-ggqBVdaePY67cOM2LVZz3OQgqdMy?purpose=fullsize)
+
+Minimal
+
+MINIMAL · Black
+
+Contemporary minimalist profile
+
+View product concept
+
+![Uchwyt meblowy klasyczny srebrny połysk 35 x 1,4 x 3 cm • Cena, Opinie - Allegro](https://images.openai.com/static-rsc-4/u8ku1hwKFKc36mvUVLmxtI_uCk040q35gl5uGud_8KQ-N40qnIyBkpED8yTq1Q96gTAnobnxry0aV-JABBHibMJkpAwJyS5eI6dIXSKZ2vv_E6abRuIPPTgRxRJ3Vh0TR1e5Z17mDwLcrLwcqNJfQ3ZNCjEVvHNIuL0lykTUfNbC3luvhClPD-5nw48NGwt1?purpose=fullsize)
+
+Linear
+
+LINEAR · Chrome
+
+Decorative furniture component
+
+View product concept
+
+Interactive demonstration using illustrative product examples, not actual Bueso stock or references.
+
+### B. Individual product pages
+
+Every actual product should have its own page, with a consistent structure:
+
+![Pharlap Chrome Metal Leg 95mm | Angled Furniture Leg - Australia Delivery](https://images.openai.com/static-rsc-4/A9XNwiy7UcDbaSNeE7-JIOZyJZS97cwcAWrGoHZJBcHoFlRphljvBEeSJtbjhIcGLYBBArIUL1cbWHZ2xAX9TxxLsWpjt1nHA0NCA7VFsNspwT33CFPqUQlUgGn7mJZjZJXt0O2IenggYxF_5xth58SPWB4_0bVbYwFZEgOWbntk7NEsWT4wo6IijrCtgQtc?purpose=fullsize)
+
+![Vezi aici! Picior mobilier Ronda Simplu, finisaj auriu periat](https://images.openai.com/static-rsc-4/Nwz-ZHTMcaMH6sXGXIcAOOaZ86WMHRWxlLWE6h7iEjFhQx-rUUlEC5NZH-EQJLB1B6bnvi9l5AOr4SgtrABUOy-2WbffyDWeYeU6DoF6bBiUxBb6_dOhc7MaBYQ0peWhLsMWyQCE3MsljvG64vhxPoaCxc87kutYCQ30roKaNPu6JZx_e7PMbEGwwFdd6yJ-?purpose=fullsize)
+
+![Swatches – From The Anvil](https://images.openai.com/static-rsc-4/XpBsbH2Go8HLThVX1qhf-kqYKUz-oXcv_quRBa-mPkyoj1SFSPqdURrp8hvXDk-5Ch_FuJCe_o4af8BkYdMhdbALPewlpijOqWufMeWd_5vmr-FuPa1Ye8EtRbuyZmENb7ZpHFFGzirMEkCHibMNPQ4ZZlXnfGUyjpV8WuVL99KyXASoj29LOXK0SDDKdYdB?purpose=fullsize)
+
+![Мебельная ножка Fleming сталь хромированная H=180 мм купить в Украине - интернет-магазин Сириус](https://images.openai.com/static-rsc-4/5xfhXqFJYUPtofDjfgbIes8KF3GADYo-PF3YIHY7bN262_GeUkPaMgMIM_kU6EBH9O1-KM1ZEzrt4EENYdstsc-UoXr9gaS7hJpZnovhBc9xYKKtj75KxaYuDrGZRqD4nHZwvK_Z98Hg2bPCd_jufE9AIzS_nk9J8IDsdYvgqwwY1aYXIGpKBkjH5PUCTX9E?purpose=fullsize)
+
+![Patas metálicas angular para Sofas cromadas 110 mm](https://images.openai.com/static-rsc-4/xfyEo26_cN1X-xp8sjn7SvNB1CJWke7DJMNGeWSOXpLcXXylJ8KPIXzKwlC0B7tBS2SwkocY6hmL3kGLrK7WOz6oIuOkhvULNMS9udJJHfVd9VypG_-DFkVCL137Htg93_AcdnDP2t_Cnp7okxCbxbjs0vYd9koYPUcaxHKewITPVHrEHCm23EXn2ZjhJEJ_?purpose=fullsize)
+
+![Charlie Finish Sample | Material Swatches | Casson Hardware](https://images.openai.com/static-rsc-4/PND1aZML9vhLaLRUaFY9HkueS1tO4xB3lKkB4ieWNF7onP0-HTJRYWGm3nf3imHX3hBPkkfFZI_R77ye0Is1j5OxCdhqL9nRDv1vrqJs9182HJJN813lHIZ7s7OL-7DYm3P3iagcK6tgHQIx1AYLXytniidPCbUaDvOv61tXBddRtUiPrrrgb92fxahGZIGK?purpose=fullsize)
+
+![Picior mobila G0029F H100 mm, gold CONCRIS | Concris](https://images.openai.com/static-rsc-4/2qfvbBjKmXHSQ6aikie55f2t6dkIPXSQlllPf6AKlw6yCJt4RTeIeFy5nKN9YfXKgUcIgICSKOoz70Ai2Gusw5bvvWEHrjbmHE8KKoSmUAFvqxIEf4QKjyuD3lEpRrwTEjMcf_dxAFOgoVKC2vz0fEWo1hS0N_A87eMIUV_8iQyNZ4OuInoVqg3TCILuX4FD?purpose=fullsize)
+
+![Studio Furniture Handle | 4 Finishes | 7 Sizes – HAFELE HOME](https://images.openai.com/static-rsc-4/y8reABtkYBlN97XBXoioHwRsAOT6rrmlOIIog1xKakJlVmtY70iFpGYa_KCshkHJZg0GH4K3EqiqfwPy3mcc5KgQ1UYxF2YLHT6RkoT81o4NNWf8G_7MjoWE-Yz3D3f8-0MyxOKQ6sO6rOZo8r7THpGgHatmNVt4wi5dWjjozqYwWMw7A5uLXEU5tS78Av7e?purpose=fullsize)
+
+![Sofaben i metal 19 cm - Sølv - 24hshop.dk](https://images.openai.com/static-rsc-4/TlW9vNlLG_6pwnUKcs0HiwpQvo0c1wszcGA7PsZoGhJ6b94AX9pWBnXjKA6wLULx9EhXk_PHfGlfE1Ou2YRqcZx4-VFibrXfY1hw7qDa7yMaEEq9JBw_XPEbwgbiDFbE7tc4tZOcp2DNTGGLHAt0hPrtnQ6GkONMtYdKmTSprxc_wA_9gWnf-rbsxYoi5Pjl?purpose=fullsize)
+
+![Bone bútorláb Fekete matt | Modern bútorláb| Bútorkiegészítők|Fémkiegészítők |Urban bútorlábak| Fekete matt bútorláb |Bútorzat| Bútorlábak| Minőségi kiegészítők| Fém bútorlábak](https://images.openai.com/static-rsc-4/7uikJCzsLof6NZGh-BXr6k2J1Clgvsh5INAxDr35y9GFv1FDb5je9Ob_ZgOxfcZC45oAWtfTvGic0x7N9u6L1b1LpqWUF8cB1755gcQZRMmQ6_XN7GCmQCDQSnfmKGFU3AJg7r7QDdXuIgduL8XP4nO8I4V6ARIGg0YVXEY6Yb1STDAqGOrBZ5128vYm6bH3?purpose=fullsize)
+
+![Carmel Custom Sideboard/credenza - Etsy](https://images.openai.com/static-rsc-4/bCbepUcXuvASJwR611KkAh9dN8S26VPgHx_W4iuvRhuReO5-1N6cre3HaPdUi413KIt05---ORvvbgnsOurj_HvvvIQ9D-orf6yxw2V4JD2BofjsrEvVkTmdER8gZPmKvz1L0BcTcyOHQ_7vLmDFtDy5KtcPfGOdrxWR8HA52uO8w5KWw7a-sBpM57kxE9PF?purpose=fullsize)
+
+| Information       | Details                         |
+| ----------------- | ------------------------------- |
+| Product name      | Commercial product name         |
+| Reference         | Actual Bueso reference          |
+| Dimensions        | Height, width, length           |
+| Material          | Verified material specification |
+| Finish            | Chrome, gold, black, etc.       |
+| Packaging         | Units per box                   |
+| Minimum quantity  | Verified MOQ                    |
+| Technical drawing | PDF download                    |
+| Availability      | Confirmed by sales team         |
+
+### C. Product configurator
+
+This could become one of the most distinctive features of the website.
+
+The customer selects:
+
+* Product family.
+
+* Product model.
+
+* Dimensions or available sizes.
+
+* Surface finish.
+
+* Quantity.
+
+* Packaging requirements.
+
+The interface then displays a product summary and adds the configuration to a quotation list.
+
+One important distinction: the configurator should only allow combinations that the factory actually produces. It must not promise a finish or dimension that is technically unavailable.
+
+### D. Quotation basket
+
+Instead of sending separate enquiries for each product, the customer can collect multiple references.
+
+The quotation basket should contain:
+
+* Product reference.
+
+* Product image.
+
+* Finish.
+
+* Quantity.
+
+* Packaging.
+
+* Notes.
+
+* Downloadable quotation request PDF.
+
+The customer should be able to submit everything in one enquiry.
+
+The current catalogue already distinguishes quotation requests from actual orders, which is an important commercial safeguard to retain. Plásticos Bueso
+
+### 6\. Industrial service pages
+
+The three industrial services deserve dedicated landing pages with a consistent design system.
+
+The current pages already contain technical descriptions and application examples, which provide a good starting point. Plásticos Bueso +2
+
+I would use the following template:
+
+INDUSTRIAL SERVICE PAGE TEMPLATE
+
+### Plastic injection manufacturing
+
+![SVAROX | Naši Proizvodi - Tehnički delovi i kućišta od plastike](https://images.openai.com/static-rsc-4/Fk9srnroFZryh5KXa1hd5XzapKI7wUy0OhcvflROZTUpSMEFQuHQM_P2QjbZJZzgsRfFgjYwhWJkCfalVVa5FiVr52qx4QHyMvhLQW6J92Ucqym_Cj30UDJwcygox7x2KOdL5qFYaCnvPz_QvV6parWdk8TrgQzeceeNJv1OGi8yzKdL3eNVaUx8N_S4F1Ul?purpose=fullsize)
+
+01 — Introduction
+
+What the process does and what types of customers it serves.
+
+02 — Technical capabilities
+
+Materials, machinery, part sizes, tolerances and production volumes, where verified.
+
+03 — Manufacturing process
+
+A visual step-by-step explanation.
+
+04 — Applications
+
+Real examples of manufactured components.
+
+05 — Quality and technical evaluation
+
+Inspection, quality control and project requirements.
+
+06 — Request a quotation
+
+Dedicated technical enquiry form.
+
+I would also add a technical comparison section explaining the differences between galvanoplasty and vacuum metallization.
+
+This helps customers understand which process is appropriate for their application.
+
+A terminology check is necessary before publication: the existing vacuum-metallization page uses PVD terminology. The actual deposition technology should be confirmed by the production team before describing all vacuum metallization as PVD.
+
+### 7\. A proper B2B quotation system
+
+This is a particularly important investment.
+
+Currently, the homepage includes a quotation form for industrial enquiries. Plásticos Bueso, Braga
+
+I would make the form intelligent, changing its fields according to the type of enquiry.
+
+### Request a quotation
+
+Conceptual interactive enquiry form.
+
+What are you looking for?
+
+Plastic injection
+
+Plastic chrome plating
+
+Vacuum metallization
+
+Furniture components
+
+Classic vehicle restoration
+
+Company name
+
+Business email
+
+Estimated quantity
+
+Under 1,000
+
+1,000–5,000
+
+5,000–20,000
+
+Over 20,000
+
+Not determined
+
+Project details
+
+Copy enquiry detailsDemonstration only: this does not send an enquiry to Plásticos Bueso.
+
+For the production version, I would add:
+
+* Secure file upload for drawings, photographs and 3D models.
+
+* STEP, STL, PDF and image file support.
+
+* Automatic enquiry reference numbers.
+
+* Email confirmation.
+
+* CRM integration.
+
+* Internal enquiry status tracking.
+
+This turns the website into a lead-generation and customer-management tool, rather than simply a contact page.
+
+### 8\. Projects and manufacturing portfolio
+
+I would invest considerably more in the Projects section.
+
+Industrial buyers want evidence that a manufacturer can deliver.
+
+Instead of simply showing a gallery, build case studies around real components and manufacturing processes.
+
+Each project should contain:
+
+* Customer industry (with permission).
+
+* Component description.
+
+* Manufacturing process.
+
+* Material.
+
+* Surface finish.
+
+* Production challenges.
+
+* Final application.
+
+* Photography of the finished component.
+
+![ABS Shower Head | ABS Shower | ABS Hand Shower - Aquant](https://images.openai.com/static-rsc-4/HrrYQ0WILPF7LarD_vcZeOgrLQGdG_uksEeFAisMyPg2lAkD50zTpQhMQsLPcFvCiFj-eUnDPeZrz_abkHeGVZl36SZs0HJP_bX54WIVKZIC8e-piD8qO_waDg-3K-mSiUNNPn730mjm2H3uWx-WN-io1vbUulJuR2HBbSfR66fNepj_lT33sVglgqclUyUN?purpose=fullsize)
+
+Sanitary components
+
+Galvanoplasty and metallic finishes.
+
+![HERO CHESTER ÜÇLÜ KOLTUK, KREM](https://images.openai.com/static-rsc-4/O66reIQ2MXN8tpiEontaeLMpacebvl0LHVg1wZvfYBYqBk1p7yiUX7IEhBCN_kR24ds-giLDJadRabKexkxso2NTBOaqglXaciNcMzY7twhGiPCu_2SM_-dq8lt4voXQ0iOkXaRlB4NXHkp5TKxLhWzyR9jsD87-pbHI80pda-t24Q9CpBvIPTN5m97O_2ul?purpose=fullsize)
+
+Furniture components
+
+Furniture manufacturing and finishes.
+
+![Precision Injection Molding Services for B2B Manufacturers: High-Accuracy Components & Cost Efficiency](https://images.openai.com/static-rsc-4/pVGK6Gf712-gfiNUBfXULCOWAE-YEZVMjcGlryN3D6YQN2ilpGy_Hs_gMQzsYhkBW2IFuq-smdJvNfv_UFPdNlRUXMgtOatASI-TGZQvlKj5K4DLJuqwgME-xx8GpkK66F0L4cQqmx7jabqjg-Pp8QE_c1Xxe7XcmUBcTxWomYYjCHh-ICVojEZK6RncEgQ-?purpose=fullsize)
+
+Technical components
+
+Injection moulding applications.
+
+![Reflector headlight for PORSCHE 911 F/G SC Carrera 930 964 9016311030](https://images.openai.com/static-rsc-4/sGWlX_aIocqeh80aATcNMWuxm2ttXRlP_8LLuB2eGUNcCbpEJMhXxZ6tYOTT51GtdieOfrmpaoYql00KbH_9-92H6IKWgym3JVjHFL2s00rVmvuTiRDXbBK08olSWl4boeYDSJqxDuWc3dsKxnaY_Z6n2_a2AbX3k3ztAcxcCPhJdGj6H0HouAdaxuVxPr0b?purpose=fullsize)
+
+Classic restoration
+
+Specialised reflective finishes.
+
+The projects should be filterable by industry, manufacturing process and finish.
+
+### 9\. Internationalisation and sales growth
+
+I would retain Portuguese, English and Spanish, but treat the English version as a genuine international sales channel.
+
+Recommended markets to investigate:
+
+* Spain
+
+* France
+
+* Germany
+
+* Italy
+
+* Benelux
+
+* Other European furniture manufacturing markets
+
+These are target-market hypotheses, not confirmed existing customer markets.
+
+### International sales features
+
+| Feature                     | Benefit                                |
+| --------------------------- | -------------------------------------- |
+| English technical catalogue | Easier international product discovery |
+| Distributor enquiry form    | Attract wholesale partners             |
+| Product PDF downloads       | Easier sharing within purchasing teams |
+| Technical datasheets        | Reduce initial sales questions         |
+| Clear MOQ information       | Qualify enquiries                      |
+| Export information          | Clarify commercial logistics           |
+| Dedicated landing pages     | Target international search traffic    |
+
+A particularly useful feature would be a Distributor Portal.
+
+It could eventually offer authorised customers:
+
+* Saved product lists.
+
+* Product documentation.
+
+* Previous quotation requests.
+
+* Repeat-order enquiry.
+
+* Personalised pricing, if supported by the commercial system.
+
+I would keep this as a second development phase rather than introduce unnecessary account complexity immediately.
+
+### 10\. SEO and digital marketing strategy
+
+I would organise SEO around actual commercial intent rather than just company descriptions.
+
+### Suggested SEO landing pages
+
+| Landing page          | Target keyword                      |
+| --------------------- | ----------------------------------- |
+| Plastic injection     | Plastic injection moulding Portugal |
+| Chrome plating        | Plastic chrome plating              |
+| Vacuum metallization  | Vacuum metallization services       |
+| Sofa feet             | Sofa feet manufacturer              |
+| Furniture accessories | Furniture components wholesale      |
+| Sanitary products     | Chrome-plated sanitary components   |
+| Restoration           | Classic car reflector restoration   |
+
+### Technical SEO checklist
+
+* Unique page titles and meta descriptions.
+
+* Proper H1/H2 heading hierarchy.
+
+* Canonical URLs.
+
+* XML sitemap.
+
+* Robots.txt.
+
+* Google Search Console.
+
+* Google Analytics 4 or equivalent analytics.
+
+* Product structured data where appropriate.
+
+* Organisation and service structured data.
+
+* Descriptive image filenames and alt text.
+
+* Internal linking between services and applications.
+
+* Correct hreflang configuration.
+
+* Redirects for changed URLs.
+
+Important: I would preserve existing URLs wherever possible, especially the product catalogue and service pages, to avoid losing accumulated search visibility.
+
+### Content marketing
+
+I would publish technical articles that answer genuine customer questions.
+
+Examples:
+
+* How is chrome plating applied to ABS plastic?
+
+* What is the difference between galvanoplasty and vacuum metallization?
+
+* How to choose the right finish for furniture components.
+
+* What information is needed for a plastic injection quotation?
+
+* How to select sofa feet for different furniture designs.
+
+* How are classic automotive reflectors restored?
+
+These articles can attract buyers much earlier in their purchasing process.
+
+### 11\. Technical architecture
+
+For the development itself, I would recommend a modern, maintainable stack.
+
+### Recommended technology stack
+
+![Making a custom 404 page in Next.js - DEV Community](https://images.openai.com/static-rsc-4/yiNG21Y6AN5ObG4nifSh8JAFCyx5_KE6wgRGgPnTN6cb1Uz6LtoZyDMtqcJoRCowi24SjSAQpDfh5vnD1hLOTABtBZ1VkSoyQElzcc9avwwOuldFK7ihrY6UrAf5bf-5ECFVBKxHpdcbWax33QHfHHpzAMc2JxdFy06JR0Y723nbFXmCPANFQm19gXMM9ajr?purpose=fullsize)
+
+Next.js + TypeScript
+
+Frontend framework, routing and server rendering.
+
+![Tailwind CSS Logo PNG Vector (AI,  SVG) Free Download](https://images.openai.com/static-rsc-4/-fPCD_rVpl47yOj8ZTD4n_t286xHxcdoCNObgJGC2cJf4E7StOJiCf9mv-RkFSvchbckT6Kbv0lFt2EXRWna5_gq_aFBbzLjicKxs-B90tsvusPI6yENcaRqMuWt9GAF2NTPdjCDnp9z446q5ioS2ewxV2-LqWcSb6-TSKqJLfdBIfgJFXpQA7WhiivjMB6l?purpose=fullsize)
+
+Tailwind CSS
+
+Responsive design system and reusable styling.
+
+![Supabase Logo & Brand Assets (SVG, PNG and vector) - Brandfetch](https://images.openai.com/static-rsc-4/yflKOFVkxQcOkMLmt02HmsFpD-gnzr9xmJbxP9uPricd1-Pg0nhsKzqQR2hsyOxgCR9RVAcHvxo8uwmgIuPC93MuH4uKuygFEtdT2bH_o6MEap_3F8m7DrZKGV_zmzfcFL-qeYQeYq8ybnw6frCpuaLFaO2w1d21nTNLzNPq35M9D0wBlkdejBQlhZ8Fjfjg?purpose=fullsize)
+
+Supabase / PostgreSQL
+
+Product database, quotation records and customer accounts.
+
+![What are the pricing options for Cloudinary?](https://images.openai.com/static-rsc-4/zeb4wMnfZhB3IaZxf2_4labLkYeuWNklkd56l-wUW93ab4ujuperfIU-0m7xNMiRhSXRfvWqG_0Mcd0JrVl8azfH6SeogRtRsr_v_lgpaBT53hJ9cECCM5ZOjsNjnBlEeaNZjTvtJlTw7NeleIPErS5J1Z1683Dk7im4u5ji-vsuTU5b719DBpqV8dUukKOn?purpose=fullsize)
+
+Cloudinary or equivalent
+
+Optimised product images and media delivery.
+
+![Resend Logo PNG Vector (SVG) Free Download](https://images.openai.com/static-rsc-4/smeqK2Jo-A2lr_9SJ_W5Rnt5KPQLT00o8HsD_JxfKBC6ncIphoTjJQn-ZJVWN8GLnAjFWrw2vzaMdxx7iXclIMLlEDCCu70hOCjMWvdSpg7XEeUWVVWrlkGO7fcMvWaSI3DO37a6cnPZRYVOqNSUg0OykpcDtoA628Pmw6Jc7vRSs4g3V3D4Ew28-Dfd6D5a?purpose=fullsize)
+
+Transactional email
+
+Quotation confirmations and enquiry notifications.
+
+### Proposed architecture
+
+```mermaid
+
+flowchart TD
+    A["Bueso Website"] --> B["Next.js Frontend"]
+    B --> C["Industrial Services"]
+    B --> D["Product Catalogue"]
+    B --> E["Projects & Company"]
+    B --> F["Quotation System"]
+    D --> G["Product Database"]
+    F --> H["Backend API"]
+    H --> I["PostgreSQL"]
+    H --> J["Email Notifications"]
+    H --> K["CRM Integration"]
+    G --> L["Product Media Storage"]
+```
+
+### Why this architecture?
+
+* Server-rendered pages help search engine discovery.
+
+* TypeScript improves development reliability.
+
+* The catalogue can grow without becoming difficult to maintain.
+
+* Products can be updated through an administration interface.
+
+* Quotation requests can be managed centrally.
+
+* The website can eventually support a distributor portal.
+
+I would not migrate technology simply for the sake of using something new. The existing hosting, website framework and catalogue data should first be audited. A migration is justified only if it improves maintainability, performance or commercial functionality.
+
+### 12\. Performance, mobile and accessibility
+
+The redesign should be mobile-first.
+
+This is especially important because a purchasing manager may open a product catalogue directly from an email or search result on a phone.
+
+My targets for development would be:
+
+| Metric                    | Target           |
+| ------------------------- | ---------------- |
+| Largest Contentful Paint  | ≤ 2.5 seconds    |
+| Interaction to Next Paint | ≤ 200 ms         |
+| Cumulative Layout Shift   | ≤ 0.1            |
+| Accessibility             | WCAG 2.2 AA      |
+| Mobile usability          | Fully responsive |
+
+These are proposed acceptance targets, not current measurements.
+
+Other requirements:
+
+* Responsive image formats such as WebP or AVIF.
+
+* Lazy loading for below-the-fold imagery.
+
+* Optimised fonts.
+
+* Keyboard-accessible catalogue filters.
+
+* Visible focus states.
+
+* Proper form labels and error messages.
+
+* Adequate contrast.
+
+* Reduced-motion support.
+
+* Cookie consent and privacy compliance where applicable.
+
+### 13\. Implementation roadmap
+
+I recommend dividing the project into four phases so the company can continue operating while the website evolves.
+
+* Phase 1 — Visual redesign and positioning
+
+    Highest priority
+
+    Estimated duration: 2–3 weeks.
+
+    * New homepage.
+
+    * Updated visual identity and design system.
+
+    * Improved navigation.
+
+    * Separate industrial and product journeys.
+
+    * Responsive layouts.
+
+    * Improved contact and quotation entry points.
+
+* Phase 2 — Product catalogue
+
+    Estimated duration: 3–5 weeks.
+
+    * Product database.
+
+    * Product reference pages.
+
+    * Advanced filters.
+
+    * Finish selection.
+
+    * Technical documentation.
+
+    * Multi-product quotation basket.
+
+* Phase 3 — Business functionality
+
+    Estimated duration: 2–4 weeks.
+
+    * Intelligent quotation system.
+
+    * File uploads.
+
+    * CRM integration.
+
+    * Enquiry management.
+
+    * Distributor functionality.
+
+* Phase 4 — SEO and optimisation
+
+    Estimated duration: 1–2 weeks initially, followed by continuous improvement.
+
+    * Technical SEO.
+
+    * Multilingual optimisation.
+
+    * Performance.
+
+    * Analytics.
+
+    * Conversion tracking.
+
+    * Search visibility monitoring.
+
+Indicative planning estimates, assuming access to the existing website, product information, photographs and development resources. They are not supplier quotations.
+
+### 14\. How we will measure success
+
+The redesigned website should be evaluated on business outcomes, not just appearance.
+
+I would monitor:
+
+| KPI                             | What it tells us              |
+| ------------------------------- | ----------------------------- |
+| Industrial quotation requests   | Manufacturing lead generation |
+| Product catalogue enquiries     | Product sales interest        |
+| Catalogue-to-enquiry conversion | Catalogue effectiveness       |
+| Distributor enquiries           | Wholesale growth              |
+| Organic search traffic          | SEO performance               |
+| International enquiries         | Export potential              |
+| Qualified enquiry rate          | Commercial lead quality       |
+
+The first objective should be to establish a reliable baseline before setting numerical growth targets.
+
+### 15\. What I need to validate before development
+
+There are a few important things that should not be invented during the redesign.
+
+* Actual product references, dimensions and photographs.
+
+* Current product database and catalogue logic.
+
+* Confirmed materials and available finishes.
+
+* Manufacturing capabilities and technical limits.
+
+* Actual minimum order quantities and packaging.
+
+* Whether the current website has an administration system.
+
+* Current hosting and technology.
+
+* Existing analytics and SEO performance.
+
+* Whether the company wants online ordering or quotation requests only.
+
+I would also verify the exact technical terminology used for the vacuum metallization process and the claim of fully integrated production before publishing new marketing content.
+
+### My recommendation: build the redesign prototype first
+
+Rather than immediately modifying the live website, I would create a separate, interactive prototype.
+
+This allows us to evaluate the new direction before making changes to bueso.pt.
+
+### Proposed development deliverable
+
+Recommended next step
+
+Plásticos Bueso — Website 2.0
+
+A complete interactive website prototype with:
+
+* Premium industrial homepage.
+
+* Responsive desktop and mobile layouts.
+
+* Industrial services pages.
+
+* Furniture product catalogue.
+
+* Interactive product filtering.
+
+* Product detail presentation.
+
+* Finish-selection concept.
+
+* Quotation basket.
+
+* Contact and enquiry experience.
+
+* Portuguese and English content structure.
+
+Design direction
+
+![Best White Website Design Inspirations](https://images.openai.com/static-rsc-4/gtZGlPrv2XQLkUyqC3971L1RuF2S4eTKB8EbxpINKMv5w4nFZXfWoIP3zCElj4vE0M2J2Btey7awGrdB4wmMstLDN_12e8lGopCeQNovFFiFoQYGGGb5d9AelCPL3p5zSMOPC0avMHesYkTOg9cwk9DbIiOYQv84EqjYS4wrozI7Li53L_A73msFpWK7E9mP?purpose=fullsize)
+
+![London Architectural Hardware - Awwwards Honorable Mention](https://images.openai.com/static-rsc-4/GogNoacalBxwjoqzb-NqHxmlszfbwHQbsT00Zb85CaMYbWZZbCLpeXsbmVgUS4kMcpWMUtAhgnwg27RsYE_-7_qjrr8AsvW0BkuIWVKIeLlOYUjZzCmwPKKenmb5gpHpEYMoSMv5poEI8MrayYNgkXf-89aaagaEm6XLNUc6Xs_OuXFZjkenbBijHdvREkMk?purpose=fullsize)
+
+!["SAFROTECH" - CSS Winner](https://images.openai.com/static-rsc-4/7dejCkDj_hHQzFOH-gmUPzCNZzWUr3j--1jJgrAekYIIDszhU_7zuF1Jd9gS9n9qQiV_FEieBXrmw-ni4qv5geDH6nhZfXPh66bz-Cz4zwLCOGx2LoOFcp2nTTrsiDS6qaPvDaDTE7cngAglqFyXqEUAvVZRAwVhj5_lYeRsRyA0FtbqBxGYQG5ZAxCdSXnJ?purpose=fullsize)
+
+![Kafa CNC Automation Website Design by Mehedi Hasan on Dribbble](https://images.openai.com/static-rsc-4/ECx06HI6fnpIZdMx0f7N0nRlhXUHlGK5Ji4FMtrxqS30rygO1IJBBPkiATH3E3pEuBCJp1Bpy2dUtO8VBP_Ww-eV_8GAEJTqHDGnZ_8ACw3pH8-1_OnLQZO3yMHO6i7FY86jvQ2tNUHK37Ls497IHvZ8xtBVuSOtyy5ZhJz-Px8ZJL8lb9H87BkXp6CyzmvG?purpose=fullsize)
+
+Visual inspiration, not existing Bueso website screenshots.
+
+### One important decision before building
+
+1\. Which visual direction should we follow?
+
+Premium industrial + luxury productBalanced manufacturing credibility and premium furniture presentation. My recommendation.
+
+Industrial engineeringDarker, technical, machinery and manufacturing focused.
+
+Premium product brandLighter, minimalist, elegant and product photography focused.
+
+2\. How ambitious should the prototype be?
+
+Complete website redesign and interactive catalogue
+
+Homepage redesign first
+
+Product catalogue and configurator first
+
+3\. Languages
+
+Portuguese and English
+
+Portuguese, English and Spanish
+
+Portuguese initially
+
+Start building the redesign
+
+My preference is the complete hybrid redesign: an industrial manufacturer with the visual sophistication of a premium European furniture-components brand. That is the positioning I believe gives Plásticos Bueso the strongest opportunity to stand out internationally.

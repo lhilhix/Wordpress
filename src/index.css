@@ -1,76 +1,107 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap');
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
+  /* Redesigned Typography System */
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --color-bfi-red: #FF0044; /* Bold, vibrant red like BFI */
-  --color-industrial-black: #0A0A0A;
-  --color-industrial-gray: #F5F5F5;
-  --color-dark-bg: #0D0F12;
-  --color-dark-surface: #14171D;
-  --color-dark-card: #1B1F27;
-  --color-dark-border: #282D38;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Proposed Plásticos Bueso Color System */
+  --color-bueso-charcoal: #17252C;
+  --color-bueso-graphite: #303E45;
+  --color-bueso-ivory: #F3F2EE;
+  --color-bueso-silver: #B9C1C3;
+  --color-bueso-bronze: #B88A52;
+  --color-bueso-bronze-dark: #9A7140;
+
+  /* Harmonized Aliases (keeps legacy views consistent with the new brand identity) */
+  --color-bfi-red: #B88A52;
+  --color-industrial-black: #17252C;
+  --color-industrial-gray: #F3F2EE;
+  --color-dark-bg: #101A1F;
+  --color-dark-surface: #17252C;
+  --color-dark-card: #1F2E36;
+  --color-dark-border: #303E45;
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
   body {
-    @apply bg-white text-industrial-black font-sans antialiased transition-colors duration-200;
+    @apply bg-[#F3F2EE] text-[#17252C] font-sans antialiased transition-colors duration-200;
   }
-  
+
   html.dark body {
-    background-color: #0D0F12;
-    color: #F3F4F6;
+    background-color: #101A1F;
+    color: #F3F2EE;
   }
-}
 
-/* BFI-style grid borders */
-.bfi-grid {
-  @apply border-t border-l border-industrial-black/10;
-}
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
 
-html.dark .bfi-grid {
-  border-color: rgba(255, 255, 255, 0.1);
-}
-
-.bfi-grid-item {
-  @apply border-r border-b border-industrial-black/10 p-4 sm:p-6 transition-colors duration-300;
-}
-
-html.dark .bfi-grid-item {
-  border-color: rgba(255, 255, 255, 0.1);
-}
-
-.bfi-grid-item:hover {
-  @apply bg-industrial-gray;
-}
-
-html.dark .bfi-grid-item:hover {
-  background-color: #1B1F27;
-}
-
-/* Massive display type */
-.display-large {
-  @apply text-[clamp(2.5rem,8vw,8rem)] font-black leading-[0.85] tracking-tighter uppercase;
+  *:focus-visible {
+    outline: 2px solid #B88A52;
+    outline-offset: 2px;
+  }
 }
 
 /* Fix sticky header overlap for anchor links */
 [id] {
-  scroll-margin-top: 5rem; /* Matches the 80px (h-20) navbar height */
+  scroll-margin-top: 5.5rem;
+}
+
+/* Editorial architectural grid borders */
+.bfi-grid {
+  @apply border-t border-l border-[#17252C]/12;
+}
+
+html.dark .bfi-grid {
+  border-color: rgba(185, 193, 195, 0.16);
+}
+
+.bfi-grid-item {
+  @apply border-r border-b border-[#17252C]/12 p-6 sm:p-8 transition-colors duration-200;
+}
+
+html.dark .bfi-grid-item {
+  border-color: rgba(185, 193, 195, 0.16);
+}
+
+.bfi-grid-item:hover {
+  background-color: #EAE8E2;
+}
+
+html.dark .bfi-grid-item:hover {
+  background-color: #1F2E36;
+}
+
+/* Refined European industrial display type (Manrope) */
+.display-large {
+  font-family: var(--font-display);
+  @apply text-[clamp(2.35rem,5vw,4.5rem)] font-bold leading-[1.04] tracking-[-0.03em];
+  text-wrap: balance;
 }
 
 .display-medium {
-  @apply text-[clamp(1.5rem,4vw,3.5rem)] font-extrabold leading-[0.9] tracking-tight uppercase;
+  font-family: var(--font-display);
+  @apply text-[clamp(1.75rem,3.4vw,2.9rem)] font-bold leading-[1.08] tracking-[-0.025em];
+  text-wrap: balance;
 }
 
-/* Micro-labels */
+/* Clean quiet technical kicker */
 .micro-label {
-  @apply text-[10px] font-bold uppercase tracking-[0.15em] text-industrial-black/50;
+  font-family: var(--font-mono);
+  @apply text-[11px] font-medium uppercase tracking-[0.14em] text-[#303E45]/75;
 }
 
 html.dark .micro-label {
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(185, 193, 195, 0.78);
 }
 
 /* Custom scrollbar */
@@ -84,9 +115,18 @@ html.dark .micro-label {
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.2);
+  background: rgba(23, 37, 44, 0.22);
 }
 
 html.dark .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(185, 193, 195, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
