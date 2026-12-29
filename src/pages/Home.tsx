@@ -55,7 +55,7 @@ export default function Home() {
           <div className="max-w-screen-2xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div className="max-w-2xl">
-                <div className="micro-label text-[#B88A52] mb-3">
+                <div className="micro-label text-[#966D3C] dark:text-[#C99B63] mb-3">
                   01 / {t("O Que Fazemos", "What We Do")}
                 </div>
                 <h2 className="display-medium text-[#17252C] dark:text-[#F3F2EE]">
@@ -115,7 +115,7 @@ export default function Home() {
         <section className="py-24 px-6 bg-white dark:bg-[#17252C] border-y border-[#17252C]/10 dark:border-[#B9C1C3]/15">
           <div className="max-w-screen-2xl mx-auto">
             <div className="max-w-2xl mb-14">
-              <div className="micro-label text-[#B88A52] mb-3">
+              <div className="micro-label text-[#966D3C] dark:text-[#C99B63] mb-3">
                 02 / {t("Os Nossos Produtos", "Our Products")}
               </div>
               <h2 className="display-medium text-[#17252C] dark:text-[#F3F2EE]">
@@ -142,7 +142,7 @@ export default function Home() {
                 </div>
                 <div className="p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
                   <div>
-                    <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#B88A52] mb-2">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#966D3C] dark:text-[#C99B63] mb-2">
                       {t("Mobiliário", "Furniture")}
                     </div>
                     <h3 className="text-2xl font-bold tracking-tight text-[#17252C] dark:text-[#F3F2EE] mb-2">
@@ -176,7 +176,7 @@ export default function Home() {
                   />
                 </div>
                 <div className="p-8">
-                  <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#B88A52] mb-2">
+                  <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#966D3C] dark:text-[#C99B63] mb-2">
                     {t("Sanitários", "Sanitary")}
                   </div>
                   <h3 className="text-2xl font-bold tracking-tight text-[#17252C] dark:text-[#F3F2EE] mb-2">

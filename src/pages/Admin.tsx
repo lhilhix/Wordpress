@@ -16,6 +16,7 @@ import {
 import { Plus, Edit2, Trash2, LogOut, Package, Settings, Layout, Info, Image as ImageIcon, X } from "lucide-react";
 import Navbar from "../components/Navbar";
 import ConfirmationModal from "../components/ConfirmationModal";
+import { BRAND_MEDIA } from "../data/brandMedia";
 
 type AdminTab = "products" | "settings";
 
@@ -24,17 +25,17 @@ export default function Admin() {
   const [activeTab, setActiveTab] = useState<AdminTab>("products");
   const [products, setProducts] = useState<Product[]>([]);
   const [settings, setSettings] = useState<SiteSettings>({
-    heroImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070",
+    heroImage: BRAND_MEDIA.heroFactory,
     logoUrl: "",
     contactEmail: "geral@bueso.pt",
     contactPhone: "+351 253 695 164",
     address: "R. António Alberto de Sousa 38 Pav.2, 4705-132 Braga, Portugal",
-    aboutText: "Fundada com a missão de transformar materiais, a Plásticos Bueso é sinónimo de inovação na indústria de plásticos. Com anos de experiência, a nossa jornada é marcada pela qualidade e pela procura constante por soluções eficientes. O nosso compromisso com a sustentabilidade e a resiliência reflete-se em cada etapa do nosso processo produtivo.",
+    aboutText: "Fundada em 1964 em Braga, a Plásticos Bueso combina três gerações de rigor industrial em injeção de plásticos, galvanoplastia e metalização a vácuo.",
     aboutImage: "",
-    servicesIntro: "Especializamo-nos em soluções inovadoras para a indústria de transformação de plásticos. Os nossos serviços abrangem injeção, cromagem e metalização a vácuo, respondendo aos mais altos padrões de exigência do setor automóvel, médico e eletrónico.",
-    metaTitle: "Plásticos Bueso | Inovação em Moldagem por Injeção",
-    metaDescription: "Especialistas em injeção de plásticos, cromagem e metalização a vácuo para as indústrias automóvel, médica e eletrónica.",
-    metaKeywords: "injeção de plásticos, moldagem, metalização vácuo, braga, portugal",
+    servicesIntro: "Especializamo-nos em soluções integradas para a indústria de transformação de plásticos: injeção de precisão, galvanoplastia (cromagem) e metalização a vácuo.",
+    metaTitle: "Plásticos Bueso | Moldagem por Injeção, Galvanoplastia e Metalização desde 1964",
+    metaDescription: "Fabricação industrial integrada em Braga, Portugal, desde 1964. Injeção de plásticos, cromagem, metalização a vácuo, mobiliário, sanitários e restauro clássico.",
+    metaKeywords: "injeção de plásticos, galvanoplastia, cromagem, metalização vácuo, braga, portugal",
   });
   const [loading, setLoading] = useState(true);
   const [isEditing, setIsEditing] = useState<string | null>(null);
@@ -45,7 +46,7 @@ export default function Admin() {
     category: "Engrenagens",
     industry: "Automóvel",
     description: "",
-    image: "https://picsum.photos/seed/default/600/600",
+    image: BRAND_MEDIA.furnitureFeet,
     images: [],
     detailedDescription: "",
     specifications: "",
@@ -117,7 +118,7 @@ export default function Admin() {
         const newImages = [...currentImages, ...uploadedUrls];
         return { 
           ...prev, 
-          image: prev.image.includes('picsum') && newImages.length > 0 ? newImages[0] : prev.image,
+          image: (prev.image.includes('picsum') || !prev.image) && newImages.length > 0 ? newImages[0] : prev.image,
           images: newImages 
         };
       });
@@ -135,7 +136,7 @@ export default function Admin() {
       return {
         ...prev,
         images: newImages,
-        image: newImages.length > 0 ? newImages[0] : "https://picsum.photos/seed/default/600/600"
+        image: newImages.length > 0 ? newImages[0] : BRAND_MEDIA.furnitureFeet
       };
     });
   };
@@ -151,20 +152,20 @@ export default function Admin() {
           category: "Engrenagens", 
           industry: "Automóvel", 
           description: "Engrenagens POM de alta durabilidade para sistemas de transmissão.", 
-          image: "https://picsum.photos/seed/gear/600/600", 
+          image: BRAND_MEDIA.injectionFloor, 
           detailedDescription: "Produzidas com alta precisão e baixo atrito para máxima eficiência energética em transmissões compactas.", 
           specifications: "Material: POM (Poliacetal)\nTolerância: ±0.01mm\nTemp. Operação: -40°C a 120°C\nDureza: 80 Shore D", 
           isFeatured: true 
         },
         { 
           id: "PB-002", 
-          name: "Caixa Estéril de Diagnóstico", 
-          category: "Caixas", 
-          industry: "Médico", 
-          description: "Caixa de policarbonato de grau médico para dispositivos de diagnóstico.", 
-          image: "https://picsum.photos/seed/medical/600/600", 
-          detailedDescription: "Desenhado especificamente para aplicações médicas críticas e de diagnóstico rápido em ambiente hospitalar.", 
-          specifications: "Material: PC de Grau Médico\nEsterilizável: Sim (Autoclave)\nTemp. Operação: Máx 135°C\nTransparência: 92%", 
+          name: "Pé de Sofá Cónico Cromado", 
+          category: "Pés de Sofá", 
+          industry: "Mobiliário", 
+          description: "Pé estrutural em ABS técnico com acabamento metálico galvânico.", 
+          image: BRAND_MEDIA.furnitureFeet, 
+          detailedDescription: "Componente estético e estrutural concebido para linhas contemporâneas de estofos.", 
+          specifications: "Material: ABS Grau Galvânico\nAcabamento: Cromado / Bronze\nEmbalagem: 100 un./caixa", 
           isFeatured: true 
         },
         { 
@@ -173,86 +174,86 @@ export default function Admin() {
           category: "Conectores", 
           industry: "Eletrónica", 
           description: "Conectores PA66 retardadores de chama para uso industrial intensivo.", 
-          image: "https://picsum.photos/seed/connector/600/600", 
+          image: BRAND_MEDIA.injectionFloor, 
           detailedDescription: "Alta resistência a temperaturas exigentes em ambientes industriais de eletrónica de potência e automação.", 
           specifications: "Material: PA66 GF30\nRetardante: V-0 (UL94)\nTemp. Operação: -40°C a 150°C\nCor: Preto Industrial", 
           isFeatured: false 
         },
         { 
           id: "PB-004", 
-          name: "Acabamento de Painel Premium", 
-          category: "Acabamentos", 
-          industry: "Automóvel", 
-          description: "Acabamento estético ABS/PC com acabamento soft-touch texturado.", 
-          image: "https://picsum.photos/seed/trim/600/600", 
-          detailedDescription: "Moldagem de dois componentes de topo para viaturas elétricas do segmento premium com alta resistência UV.", 
-          specifications: "Material: ABS/PC Blend\nRevestimento: TPE Soft-touch\nAcabamento: Texturado\nResistência UV: Alta", 
+          name: "Espelho Sanitário Cromado", 
+          category: "Sanitários", 
+          industry: "Sanitários", 
+          description: "Acabamento estético ABS/PC galvânico resistente à humidade contínua.", 
+          image: BRAND_MEDIA.sanitaryChrome, 
+          detailedDescription: "Desenvolvido para autoclismos e acessórios sanitários de alta durabilidade.", 
+          specifications: "Material: ABS/PC Blend\nProcesso: Galvanoplastia\nResistência: Ambientes húmidos", 
           isFeatured: true 
         },
         { 
           id: "PB-007", 
-          name: "Vedante de Silicone Alimentar", 
-          category: "Componentes Precisão", 
-          industry: "Industrial", 
-          description: "Vedantes de alta performance para a indústria de processamento alimentar.", 
-          image: "https://picsum.photos/seed/silicone/600/600", 
-          detailedDescription: "Vedantes flexíveis produzidos com silicone de grau alimentar, resistentes a variações térmicas extremas.", 
-          specifications: "Material: Silicone Food Grade\nCertificação: FDA Compliance\nFlexibilidade: Alta\nTemp. Operação: -60°C a 200°C", 
+          name: "Barra Decorativa de Mobiliário", 
+          category: "Barras de Mobiliário", 
+          industry: "Mobiliário", 
+          description: "Barra longitudinal cromada para frentes de sofás e cadeirões.", 
+          image: BRAND_MEDIA.chromePlating, 
+          detailedDescription: "Perfil estável preparado para acabamentos metálicos em cromado ou bronze.", 
+          specifications: "Material: ABS Grau Galvânico\nEmbalagem: 50 un./caixa", 
           isFeatured: false 
         },
         { 
           id: "PB-008", 
-          name: "Válvula de Retenção Hidráulica", 
-          category: "Outros", 
-          industry: "Industrial", 
-          description: "Válvula anti-retorno para sistemas de fluídos de alta pressão.", 
-          image: "https://picsum.photos/seed/valve/600/600", 
-          detailedDescription: "Válvula técnica injetada com polímeros reforçados para garantir estanqueidade total em circuitos hidráulicos.", 
-          specifications: "Material: PPS GF40\nPressão Máx: 10 Bar\nEstanqueidade: 100%\nDiâmetro: 12mm", 
+          name: "Refletor Metalizado a Vácuo", 
+          category: "Componentes Precisão", 
+          industry: "Automóvel", 
+          description: "Componente ótico com deposição metálica uniforme em câmara de vácuo.", 
+          image: BRAND_MEDIA.restorationReflector, 
+          detailedDescription: "Elevada refletividade e acabamento espelhado para óticas e iluminação.", 
+          specifications: "Material: PC / PBT\nProcesso: Metalização a vácuo", 
           isFeatured: false 
         },
         { 
           id: "PB-009", 
-          name: "Adaptador de Tubo Quick-Fit", 
-          category: "Conectores", 
-          industry: "Bens de Consumo", 
-          description: "Adaptador universal para sistemas de rega e jardinagem doméstica.", 
-          image: "https://picsum.photos/seed/adapter/600/600", 
-          detailedDescription: "Conetor de engate rápido otimizado para ergonomia e durabilidade em ambientes exteriores.", 
-          specifications: "Material: PP/TPE\nSistema: Quick-Click\nResistência Impacto: Alta\nCor: Cinza/Vermelho", 
+          name: "Roseta de Chuveiro Metalizada", 
+          category: "Sanitários", 
+          industry: "Sanitários", 
+          description: "Elemento decorativo para colunas de duche em cromado e prata acetinada.", 
+          image: BRAND_MEDIA.sanitaryChrome, 
+          detailedDescription: "Redução de peso face ao latão tradicional mantendo aspeto metálico premium.", 
+          specifications: "Material: ABS / PC-ABS\nAcabamento: Cromado / Prata", 
           isFeatured: false 
         },
         { 
           id: "PB-010", 
-          name: "Tampa de Proteção Eletrónica", 
-          category: "Caixas", 
-          industry: "Eletrónica", 
-          description: "Tampa protetora contra poeiras e humidade para motherboards.", 
-          image: "https://picsum.photos/seed/cover/600/600", 
-          detailedDescription: "Proteção leve e estática para componentes eletrónicos sensíveis durante o transporte e montagem.", 
-          specifications: "Material: PS Anti-estático\nEspessura: 0.8mm\nProteção: ESD Safe\nCor: Transparente", 
+          name: "Aro Decorativo em Vácuo", 
+          category: "Acabamentos", 
+          industry: "Industrial", 
+          description: "Peça decorativa leve com revestimento refletivo em câmara de vácuo.", 
+          image: BRAND_MEDIA.vacuumMetallization, 
+          detailedDescription: "Produção orientada para uniformidade estética em pequenas e médias geometrias.", 
+          specifications: "Material: ABS / PC\nProcesso: Deposição em vácuo", 
           isFeatured: false 
         },
         { 
           id: "PB-011", 
-          name: "Carcaça de Sensor IoT", 
-          category: "Caixas", 
-          industry: "Bens de Consumo", 
-          description: "Invólucro miniatura para sensores inteligentes de domótica.", 
-          image: "https://picsum.photos/seed/sensor/600/600", 
-          detailedDescription: "Caixa compacta com tolerâncias apertadas para integração perfeita de sensores e baterias.", 
-          specifications: "Material: ABS\nDimensões: 40x40x15mm\nTolerância: ±0.05mm", 
+          name: "Ponteira e Espaçador Técnico", 
+          category: "Acessórios", 
+          industry: "Mobiliário", 
+          description: "Conjunto de ponteiras decorativas para pés tubulares e estruturas estofadas.", 
+          image: BRAND_MEDIA.furnitureFeet, 
+          detailedDescription: "Produção multicavidade para elevada consistência de encaixe.", 
+          specifications: "Material: ABS / PA6\nTolerância: ±0.10mm", 
           isFeatured: true 
         },
         { 
           id: "PB-012", 
-          name: "Isolador Térmico para Motor", 
+          name: "Invólucro Técnico de Precisão", 
           category: "Componentes Precisão", 
-          industry: "Automóvel", 
-          description: "Espaçador técnico para isolamento térmico em compartimentos de motor.", 
-          image: "https://picsum.photos/seed/insulator/600/600", 
-          detailedDescription: "Peça técnica moldada com PPA para resistir a temperaturas contínuas elevadas e fluidos químicos.", 
-          specifications: "Material: PPA GF50\nTemp. Pico: 280°C\nResistência Química: Alta", 
+          industry: "Industrial", 
+          description: "Invólucro estrutural injetado em polímeros técnicos sob desenho do cliente.", 
+          image: BRAND_MEDIA.injectionFloor, 
+          detailedDescription: "Peça técnica moldada em PA66 GF30 ou PC-ABS para aplicações exigentes.", 
+          specifications: "Material: PA66 GF30\nTolerância: ±0.05mm", 
           isFeatured: false 
         }
       ];
@@ -282,7 +283,7 @@ export default function Admin() {
         category: "Engrenagens",
         industry: "Automóvel",
         description: "",
-        image: "https://picsum.photos/seed/" + Math.random() + "/600/600",
+        image: BRAND_MEDIA.furnitureFeet,
         images: [],
         detailedDescription: "",
         specifications: "",
@@ -708,7 +709,7 @@ export default function Admin() {
                         value={settings.heroImage || ""}
                         onChange={(e) => setSettings({...settings, heroImage: e.target.value})}
                         className="w-full bg-transparent border-b border-industrial-black/10 dark:border-white/20 text-industrial-black dark:text-white py-2 focus:border-bfi-red outline-none"
-                        placeholder="https://images.unsplash.com/..."
+                        placeholder="URL da imagem ou carregue ficheiro..."
                       />
                     </div>
                     <div className="relative">

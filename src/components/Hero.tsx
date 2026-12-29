@@ -14,7 +14,9 @@ export default function Hero() {
       !imgUrl ||
       imgUrl === "/fabricabueso.png" ||
       imgUrl === "fabricabueso.png" ||
-      imgUrl === "public/fabricabueso.png"
+      imgUrl === "public/fabricabueso.png" ||
+      imgUrl.includes("unsplash.com") ||
+      imgUrl.includes("picsum.photos")
     ) {
       return BRAND_MEDIA.heroFactory;
     }

@@ -8,8 +8,10 @@ import Restoration from "./pages/Restoration";
 import Calculator from "./pages/Calculator";
 import Login from "./pages/Login";
 import Admin from "./pages/Admin";
+import NotFound from "./pages/NotFound";
 import ChatWidget from "./components/ChatWidget";
 import QuoteBasketDrawer from "./components/QuoteBasketDrawer";
+import ScrollManager from "./components/ScrollManager";
 import SEORunner from "./components/SEORunner";
 import { ThemeProvider } from "./hooks/useTheme";
 import { LanguageProvider } from "./hooks/useLanguage";
@@ -21,6 +23,7 @@ export default function App() {
       <LanguageProvider>
         <QuoteBasketProvider>
           <BrowserRouter>
+            <ScrollManager />
             <SEORunner />
             <Routes>
               <Route path="/" element={<Home />} />
@@ -35,6 +38,7 @@ export default function App() {
               <Route path="/calculadora" element={<Calculator />} />
               <Route path="/login" element={<Login />} />
               <Route path="/admin" element={<Admin />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
             <QuoteBasketDrawer />
             <ChatWidget />

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Check, Copy, Paperclip, Trash2, X } from "lucide-react";
 import { useLanguage } from "../hooks/useLanguage";
+import { useQuoteBasket } from "../hooks/useQuoteBasket";
 
 export type EnquiryType =
   | "injection"
@@ -46,8 +47,11 @@ function generateReference(): string {
 
 export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps) {
   const { lang, t } = useLanguage();
+  const { clearBasket } = useQuoteBasket();
   const [submittedRef, setSubmittedRef] = useState<string | null>(null);
   const [copiedRef, setCopiedRef] = useState(false);
+  const [copiedSummary, setCopiedSummary] = useState(false);
+  const [clearBasketOnSubmit, setClearBasketOnSubmit] = useState(true);
 
   const [enquiryType, setEnquiryType] = useState<EnquiryType>("injection");
   const [company, setCompany] = useState("");
@@ -62,12 +66,28 @@ export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps
     if (isOpen) {
       setSubmittedRef(null);
       setCopiedRef(false);
+      setCopiedSummary(false);
+      setClearBasketOnSubmit(Boolean(prefill?.fromBasket));
       setEnquiryType(prefill?.enquiryType || "injection");
       setMessage(prefill?.message || "");
       setFiles([]);
       setMaterialOrModel("");
     }
   }, [isOpen, prefill]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const fileList = e.target.files ? Array.from(e.target.files) : [];
@@ -86,6 +106,9 @@ export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const ref = generateReference();
+    if (prefill?.fromBasket && clearBasketOnSubmit) {
+      clearBasket();
+    }
     setSubmittedRef(ref);
   };
 
@@ -97,6 +120,32 @@ export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps
       setTimeout(() => setCopiedRef(false), 1800);
     } catch {
       setCopiedRef(false);
+    }
+  };
+
+  const handleCopyFullSummary = async () => {
+    if (!submittedRef) return;
+    const typeObj = ENQUIRY_TYPES.find((et) => et.id === enquiryType);
+    const qtyObj = QUANTITY_RANGES.find((qr) => qr.id === quantityRange);
+    const lines = [
+      `Plásticos Bueso — ${submittedRef}`,
+      `${t("Tipo", "Type")}: ${typeObj ? (lang === "pt" ? typeObj.pt : typeObj.en) : enquiryType}`,
+      company ? `${t("Empresa", "Company")}: ${company}` : "",
+      `${t("Contacto", "Contact")}: ${contactName} (${email})`,
+      enquiryType !== "restoration" && qtyObj
+        ? `${t("Quantidade", "Quantity")}: ${lang === "pt" ? qtyObj.pt : qtyObj.en}`
+        : "",
+      materialOrModel ? `${dynamicFieldLabel}: ${materialOrModel}` : "",
+      files.length > 0 ? `${t("Anexos", "Attachments")}: ${files.map((f) => f.name).join(", ")}` : "",
+      "",
+      message,
+    ].filter(Boolean);
+    try {
+      await navigator.clipboard.writeText(lines.join("\n"));
+      setCopiedSummary(true);
+      setTimeout(() => setCopiedSummary(false), 2000);
+    } catch {
+      setCopiedSummary(false);
     }
   };
 
@@ -190,13 +239,25 @@ export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps
                     "Interactive preview: no external email was dispatched."
                   )}
                 </p>
-                <button
-                  type="button"
-                  onClick={onClose}
-                  className="mt-4 bg-[#17252C] dark:bg-[#F3F2EE] text-[#F3F2EE] dark:text-[#17252C] px-8 py-3 text-xs font-semibold uppercase tracking-[0.12em] hover:bg-[#B88A52] hover:text-white dark:hover:bg-[#B88A52] dark:hover:text-white transition-colors"
-                >
-                  {t("Concluir", "Done")}
-                </button>
+                <div className="flex flex-wrap items-center justify-center gap-3 mt-4">
+                  <button
+                    type="button"
+                    onClick={handleCopyFullSummary}
+                    className="inline-flex items-center gap-2 border border-[#17252C]/20 dark:border-[#B9C1C3]/25 px-6 py-3 text-xs font-semibold uppercase tracking-[0.1em] hover:border-[#B88A52] transition-colors"
+                  >
+                    {copiedSummary ? <Check size={14} className="text-[#B88A52]" /> : <Copy size={14} />}
+                    {copiedSummary
+                      ? t("Resumo Copiado", "Summary Copied")
+                      : t("Copiar Resumo", "Copy Summary")}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={onClose}
+                    className="bg-[#17252C] dark:bg-[#F3F2EE] text-[#F3F2EE] dark:text-[#17252C] px-8 py-3 text-xs font-semibold uppercase tracking-[0.12em] hover:bg-[#B88A52] hover:text-white dark:hover:bg-[#B88A52] dark:hover:text-white transition-colors"
+                  >
+                    {t("Concluir", "Done")}
+                  </button>
+                </div>
               </div>
             ) : (
               <form className="p-6 sm:p-8 overflow-y-auto custom-scrollbar space-y-6" onSubmit={handleSubmit}>
@@ -372,6 +433,23 @@ export default function QuoteModal({ isOpen, onClose, prefill }: QuoteModalProps
                     </div>
                   )}
                 </div>
+
+                {prefill?.fromBasket && (
+                  <label className="flex items-center gap-2.5 text-xs text-[#303E45] dark:text-[#B9C1C3] cursor-pointer select-none">
+                    <input
+                      type="checkbox"
+                      checked={clearBasketOnSubmit}
+                      onChange={(e) => setClearBasketOnSubmit(e.target.checked)}
+                      className="w-4 h-4 accent-[#B88A52]"
+                    />
+                    <span>
+                      {t(
+                        "Limpar a lista de orçamento após registar este pedido",
+                        "Clear quotation basket after submitting this enquiry"
+                      )}
+                    </span>
+                  </label>
+                )}
 
                 <button
                   type="submit"

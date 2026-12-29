@@ -131,12 +131,33 @@ export default function Services() {
                   "Engineering, injection, and metallic finishing under one roof."
                 )}
               </h1>
-              <p className="text-lg text-[#B9C1C3] leading-relaxed max-w-2xl">
+              <p className="text-lg text-[#B9C1C3] leading-relaxed max-w-2xl mb-10">
                 {t(
                   "Três processos complementares que permitem reduzir cadeias logísticas, assegurar consistência de cor e controlar cada detalhe desde o polímero até à peça final.",
                   "Three complementary technologies that simplify your supply chain, ensure finish consistency, and control every detail from polymer to final component."
                 )}
               </p>
+
+              <nav
+                aria-label={t("Atalhos de soluções", "Solutions jump links")}
+                className="flex flex-wrap items-center gap-x-6 gap-y-2.5 pt-6 border-t border-[#B9C1C3]/15 text-xs font-mono uppercase tracking-[0.12em]"
+              >
+                <a href="#injection" className="text-[#F3F2EE]/85 hover:text-[#B88A52] transition-colors whitespace-nowrap">
+                  01 · {t("Injeção", "Injection")}
+                </a>
+                <a href="#galvanoplasty" className="text-[#F3F2EE]/85 hover:text-[#B88A52] transition-colors whitespace-nowrap">
+                  02 · {t("Galvanoplastia", "Galvanoplasty")}
+                </a>
+                <a href="#metallization" className="text-[#F3F2EE]/85 hover:text-[#B88A52] transition-colors whitespace-nowrap">
+                  03 · {t("Metalização", "Metallization")}
+                </a>
+                <a href="#comparison" className="text-[#F3F2EE]/85 hover:text-[#B88A52] transition-colors whitespace-nowrap">
+                  {t("Comparação", "Comparison")}
+                </a>
+                <a href="#quote-calculator" className="text-[#B88A52] hover:text-[#F3F2EE] transition-colors whitespace-nowrap">
+                  {t("Calculadora", "Calculator")} ↓
+                </a>
+              </nav>
             </motion.div>
           </div>
         </section>
@@ -208,7 +229,7 @@ export default function Services() {
         </section>
 
         {/* Technical Comparison Table: Galvanoplasty vs Vacuum Metallization */}
-        <section className="py-20 px-6 bg-white dark:bg-[#17252C] border-y border-[#17252C]/10 dark:border-[#B9C1C3]/15">
+        <section id="comparison" className="py-20 px-6 bg-white dark:bg-[#17252C] border-y border-[#17252C]/10 dark:border-[#B9C1C3]/15">
           <div className="max-w-screen-2xl mx-auto">
             <div className="max-w-2xl mb-12">
               <div className="micro-label text-[#B88A52] mb-3">

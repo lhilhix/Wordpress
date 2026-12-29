@@ -18,7 +18,7 @@ export default function ContactSection() {
       <div className="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
         <div className="lg:col-span-5 flex flex-col justify-between">
           <div>
-            <div className="micro-label text-[#B88A52] mb-3">
+            <div className="micro-label text-[#966D3C] dark:text-[#C99B63] mb-3">
               {t("Contacto & Localização", "Contact & Location")}
             </div>
             <h2 className="display-medium text-[#17252C] dark:text-[#F3F2EE] mb-10">
@@ -41,7 +41,7 @@ export default function ContactSection() {
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block mt-1.5 text-xs font-semibold text-[#B88A52] hover:underline"
+                    className="inline-block mt-1.5 text-xs font-semibold text-[#966D3C] dark:text-[#C99B63] hover:underline"
                   >
                     {t("Abrir no Google Maps", "Open in Google Maps")} →
                   </a>

@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, Check, Copy, Download, Minus, Plus, ShoppingBag, Trash2, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useQuoteBasket } from "../hooks/useQuoteBasket";
 import { useLanguage } from "../hooks/useLanguage";
 
@@ -18,6 +18,20 @@ export default function QuoteBasketDrawer() {
   } = useQuoteBasket();
   const { lang, t } = useLanguage();
   const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (!isDrawerOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsDrawerOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isDrawerOpen, setIsDrawerOpen]);
 
   const handleCopy = async () => {
     const text = formatBasketSummary(lang);

@@ -14,6 +14,7 @@ export default function Navbar() {
   const { lang, toggleLang, t } = useLanguage();
   const { totalItemsCount, setIsDrawerOpen } = useQuoteBasket();
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [quotePrefill, setQuotePrefill] = useState<QuotePrefill | null>(null);
   const location = useLocation();
@@ -27,6 +28,26 @@ export default function Navbar() {
     window.addEventListener("openQuote", handleOpenQuote);
     return () => window.removeEventListener("openQuote", handleOpenQuote);
   }, []);
+
+  useEffect(() => {
+    const onScroll = () => setIsScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isOpen]);
 
   const navLinks = [
     { name: t("Soluções", "Solutions"), href: "/servicos" },
@@ -52,7 +73,11 @@ export default function Navbar() {
   return (
     <>
       <header className="h-[72px]">
-        <nav className="fixed w-full top-0 z-50 bg-[#F3F2EE]/95 dark:bg-[#101A1F]/95 backdrop-blur-md border-b border-[#17252C]/10 dark:border-[#B9C1C3]/15 transition-colors duration-200">
+        <nav
+          className={`fixed w-full top-0 z-50 bg-[#F3F2EE]/95 dark:bg-[#101A1F]/95 backdrop-blur-md border-b border-[#17252C]/10 dark:border-[#B9C1C3]/15 transition-all duration-200 ${
+            isScrolled ? "shadow-sm" : ""
+          }`}
+        >
           <div className="max-w-screen-2xl mx-auto px-6 h-[72px] flex items-center justify-between gap-6">
             {/* Zone 1: Single clean wordmark */}
             <Link
@@ -177,6 +202,7 @@ export default function Navbar() {
                 onClick={() => setIsOpen(!isOpen)}
                 className="p-1.5 text-[#17252C] dark:text-[#F3F2EE]"
                 aria-label={t("Abrir menu", "Toggle menu")}
+                aria-expanded={isOpen}
               >
                 {isOpen ? <X size={24} /> : <Menu size={24} />}
               </button>

@@ -396,7 +396,7 @@ const LazyImage = ({
 
 export default function Catalog() {
   const { lang, t } = useLanguage();
-  const { addItem } = useQuoteBasket();
+  const { addItem, totalItemsCount, setIsDrawerOpen } = useQuoteBasket();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const initialCatParam = searchParams.get("categoria") as CategorySlug | null;
@@ -788,19 +788,31 @@ export default function Catalog() {
                 })}
               </div>
 
-              <div className="flex items-center gap-4 text-xs font-mono tabular-nums text-[#303E45]/70 dark:text-[#B9C1C3]/70 shrink-0">
+              <div className="flex items-center gap-4 text-xs font-mono tabular-nums text-[#303E45]/75 dark:text-[#B9C1C3]/75 shrink-0">
                 <span>
                   {filteredItems.length}{" "}
                   {filteredItems.length === 1
                     ? t("referência", "reference")
                     : t("referências", "references")}
                 </span>
+                {totalItemsCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setIsDrawerOpen(true)}
+                    className="inline-flex items-center gap-1.5 text-[#966D3C] dark:text-[#C99B63] font-semibold hover:underline font-sans"
+                  >
+                    <ShoppingBag size={13} />
+                    <span>
+                      {totalItemsCount} {t("no pedido", "in basket")}
+                    </span>
+                  </button>
+                )}
                 {(selectedCategory !== "all" || selectedFinish !== "all" || searchQuery.trim()) && (
                   <button
                     id="clear-all-filters-btn"
                     type="button"
                     onClick={clearAllFilters}
-                    className="text-[#B88A52] hover:underline font-sans font-semibold"
+                    className="text-[#966D3C] dark:text-[#C99B63] hover:underline font-sans font-semibold"
                   >
                     {t("Limpar filtros", "Clear filters")}
                   </button>

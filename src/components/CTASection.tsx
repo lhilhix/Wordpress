@@ -8,7 +8,7 @@ export default function CTASection() {
   return (
     <section className="py-24 px-6 bg-[#F3F2EE] dark:bg-[#101A1F] border-t border-[#17252C]/10 dark:border-[#B9C1C3]/15 transition-colors duration-200">
       <div className="max-w-4xl mx-auto text-center">
-        <div className="micro-label text-[#B88A52] mb-4">
+        <div className="micro-label text-[#966D3C] dark:text-[#C99B63] mb-4">
           04 / {t("Trabalhe Connosco", "Let's Work Together")}
         </div>
         <h2 className="display-medium text-[#17252C] dark:text-[#F3F2EE] mb-6">
